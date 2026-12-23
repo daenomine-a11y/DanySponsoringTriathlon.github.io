@@ -135,7 +135,7 @@ footer{background:#1e2a6b;color:#b9b4e6;border-top:0}
 <section id="combinaison"><div class="wrap">
 <h2>Choisissez votre emplacement</h2>
 <p style="max-width:640px;color:var(--muted)">Chaque marque choisit un ou plusieurs emplacements.</p>
-<p style="max-width:640px;color:var(--muted)">Votre logo sera visible sur mes compétitions et dans les contenus que je publie sur TikTok et Instagram.</p>
+<p style="max-width:640px;color:var(--muted)">Votre logo sera visible sur les compétitions, les entrainements, et contenus sur les réseaux. de l'association et de l'athlète </p>
 <div class="grid">
 <div class="stage">
 <div class="tabs" role="group" aria-label="Vue de la trifonction"><button data-v="f" aria-pressed="true">Vue de face</button><button data-v="l" aria-pressed="false">Côté gauche</button><button data-v="b" aria-pressed="false">Vue de dos</button><button data-v="r" aria-pressed="false">Côté droit</button></div>
@@ -197,13 +197,13 @@ footer{background:#1e2a6b;color:#b9b4e6;border-top:0}
 <button class="btn" id="send" type="submit">Envoyer mon message</button>
 <p id="status" role="status" aria-live="polite" class="note"></p>
 </form>
-<p class="note">Ou écrivez-nous directement : <a href="mailto:dae.nomine@gmail.com">dae.nomine@gmail.com</a></p>
+<p class="note">Ou écrivez-nous directement : <a href="mailto:esprit.endurant.assos@gmail.com">esprit.endurant.assos@gmail.com</a></p>
 </div></section>
 </main>
 <footer><div class="wrap">Esprit endurant · Association loi 1901 de soutien au triathlon · SIRET [numéro SIRET] · Nauroy (Aisne) · Instagram @dadaa_tri</div></footer>
 
 <script>
-var EMAIL="dae.nomine@gmail.com";
+var EMAIL="esprit.endurant.assos@gmail.com";
 var Z=[
 {id:1,l:"Poitrine gauche",p:250,pos:{f:[291,154]}},
 {id:2,l:"Poitrine droite",p:250,pos:{f:[164,154]}},
@@ -219,8 +219,8 @@ var Z=[
 {id:12,l:"Milieu du ventre",p:250,pos:{f:[146,269]}},
 {id:13,l:"Bas du ventre",p:150,pos:{f:[146,343]}}
 ];
-var G=[{v:0,d:"Aucun supplément. Le tarif de l’emplacement suffit."},{v:20,d:"+ 20 € : un remerciement dédié dans le bilan de saison."},{v:50,d:"+ 50 € : en plus, une publication dédiée à votre entreprise sur les réseaux."},{v:100,d:"+ 100 € : en plus, une courte vidéo ou une série de stories avec votre marque."},{v:250,d:"+ 250 € : en plus, votre logo repris dans les contenus vidéo de toute la saison."}];
 var SUPPL=20;
+var G=[{v:0,d:"Aucun supplément. Le tarif de l’emplacement suffit."},{v:20,d:"+ 20 € : un remerciement dédié dans le bilan de saison."},{v:50,d:"+ 50 € : en plus, une publication dédiée à votre entreprise sur les réseaux."},{v:100,d:"+ 100 € : en plus, une courte vidéo ou une série de stories avec votre marque."},{v:250,d:"+ 250 € : en plus, votre logo repris dans les contenus vidéo de toute la saison."}];
 function total(){var t=0;for(var i in sel){t+=Z[i-1].p}if(document.getElementById("tenues").checked)t=Math.round(t*(1+SUPPL/100));return t+G[document.getElementById("gauge").value].v}
 var sel={},view="f",NS="http://www.w3.org/2000/svg";
 function eur(n){return n+" €"}
